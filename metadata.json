@@ -1,0 +1,6 @@
+{
+  "name": "Scorpion City",
+  "description": "Scorpion City: The Ultimate Real Life Simulator. Work, rise through the underworld, buy properties, build your dream garage, and rule the streets in the ultimate open-world simulation dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
